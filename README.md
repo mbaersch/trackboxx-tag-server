@@ -3,7 +3,7 @@
 
 Send pageviews, downloads, links or ecom events to Trackboxx 
 
-[![Template Status](https://img.shields.io/badge/Community%20Template%20Gallery%20Status-beta-orange)](https://tagmanager.google.com/gallery/#/owners/mbaersch/templates/trackboxx-tag-server) ![Repo Size](https://img.shields.io/github/repo-size/mbaersch/trackboxx-tag-server) ![License](https://img.shields.io/github/license/mbaersch/trackboxx-tag-server)
+![Template Status](https://img.shields.io/badge/Community%20Template%20Gallery%20Status-beta-orange) ![Repo Size](https://img.shields.io/github/repo-size/mbaersch/trackboxx-tag-server) ![License](https://img.shields.io/github/license/mbaersch/trackboxx-tag-server)
     
 ---
 
